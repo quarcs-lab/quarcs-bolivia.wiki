@@ -1,5 +1,6 @@
 To contribute to a story, you will first have to create one, then add it to the project. 
 
+# Creating a New Story
 Here are a series of steps to creating a story:
 - Take the data [here](https://raw.githubusercontent.com/DSSD-Madison/Nagoya/main/data/GeoDS4Bolivia.geojson) and explore! Or, if you have a direction already:
 - Consider applicable topic or tags for the story - What is your focus for your story?
@@ -9,6 +10,7 @@ Here are a series of steps to creating a story:
 
 Not sure where to start? Check out some of the existing stories on the site [here](https://quarcs-data.netlify.app/).
 
+# Contributing your Story
 Once you have your story ready to contribute to the project:
 - Go to the home page of the project: [https://github.com/DSSD-Madison/Nagoya](https://github.com/DSSD-Madison/Nagoya)
 - Navigate to the topic you want to modify, and under its story folder, select "Create New File". Call the new file `[FirstName]-[LastName]-story[#].md` Use the template found below to create a story.
