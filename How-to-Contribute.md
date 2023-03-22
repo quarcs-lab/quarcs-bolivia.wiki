@@ -1,52 +1,74 @@
-To contribute to a story, you will first have to create one, then add it to the project. 
+Below are the steps to contributing your own story to the site!
 
-# Creating a New Story
+### What is a Story?
+A story is a blog post-like blurb written under a topic as an analysis for that particular topic and its relevant data features. 
+
+Check out some of the existing stories on the site [here](https://quarcs-data.netlify.app/).
+
+# Drafting a New Story
 Here are a series of steps to creating a story:
 - Take the data [here](https://raw.githubusercontent.com/DSSD-Madison/Nagoya/main/data/GeoDS4Bolivia.geojson) and explore! Or, if you have a direction already:
 - Consider applicable topic or tags for the story - What is your focus for your story?
 - Consider relevant features in the dataset
 
-> We recommend to explore the dataset in [Deepnote](http://deepnote.com/) or porting your local changes to Deepnote - this will allow you to embed your code blocks on your site directly!
-
-Not sure where to start? Check out some of the existing stories on the site [here](https://quarcs-data.netlify.app/).
+> We highly recommend to explore the dataset in [Deepnote](http://deepnote.com/) or porting your local changes to Deepnote - this will allow you to embed your code blocks on your site directly for your story!
 
 # Contributing your Story
-Once you have your story ready to contribute to the project:
+Once you have your story ready to contribute to the project, the main steps will be to:
+1. Creating a Pull Request with your story
+2. Adding proper tags and information to your story
+3. Formatting your story to your liking
+4. Looking at your story in the Deploy Preview and repeating 3 until you think it's ready for review
+5. Add a reviewer and update your Pull Request!
+
+Now, let us dive into each of the respective steps:
+
+### 1. Creating a Pull Request with your story
 - Go to the home page of the project: [https://github.com/DSSD-Madison/Nagoya](https://github.com/DSSD-Madison/Nagoya)
-- Navigate to the topic you want to modify, and under its story folder, select "Create New File". Call the new file `[FirstName]-[LastName]-story[#].md` Use the template found below to create a story.
-- For some tips on modifying a Markdown file, check out this link: https://www.markdownguide.org/getting-started/
-- Once you are done with your modifications, choose "Create a New Pull Request".
-- Finally, look at the Deploy Preview and check out your story! If there are any changes you want to make, feel free to add new changes to your Pull Request
-- Once you feel that it's ready, tag one of the maintainers of the project - we'll let you know once the changes are good
-
-Here is a template to use when creating a story:
-
+- Navigate to the topic you want to modify, and under its story folder, select "Create New File". Call the new file `[FirstName]-[LastName]-story[#].md`
+> Confused on which topic is the one your want? On the website, the url should match the folder name for the topic you're under. You can use that to locate the correct folder 👍
+- Use this template to create your story
 ```md
 ---
-title: My Story
+title: StoryTitle
 author: First Last
-
+date: 2023-03-22T16:17:00+06:00
+categories: economic inequality, population
 ---
 
-## Introduction
-This is my markdown content.
-
-I can embed deepnote links here.
-
-{{ <deepnote> }}
-
-{{ <\deepnote> }}
-
-I can also write pure html.
-
-{{ <wrapper> }}
-<div>
-</div>
-{{ <\wrapper> }}
+Hello, this is a markdown file for my story.
 
 ```
+- Rename your branch "story/[FirstName]-[LastName]"
+- Choose "Create a New Pull Request"
 
+You should now see your blank story under the "Pull Requests" tab!
 
-### Additional Notes
+### 2. Adding proper tags and information to your story
+You'll want to get back to your markdown file that you created. To do this:
+- Go to the home page of the project: [https://github.com/DSSD-Madison/Nagoya](https://github.com/DSSD-Madison/Nagoya)
+- Under the branches tab, switch to your branch - "story/[FirstName]-[LastName]"
+- Renavigate to the spot where you added your story
+- Click on the pencil option to modify your story
 
+Now that you're editing your story, check out the top part of the file. The information in between the three dashes (`---`) is metadata for the file. You'll want to configure these so you're credited correctly for your story and that it's searchable for future use!
+- Fix the title, author, and date of the file
+- Adjust categories that you think fit your post the best
+> What categories are there? Check out the current comprehensive list. If you think a cateogry is missing, feel free to add it with your post!
 
+Now, commit your changes, and you should see the Pull Request update.
+
+### 3. Formatting your story to your liking
+Head back to step 2 and renavigate to your branch and file. You'll be able to add content below the metadata section of the file.
+
+- For some tips on modifying a Markdown file, check out this link: https://www.markdownguide.org/getting-started/
+Aside from Markdown, we've written up some Hugo shortcodes that make adding/formatting deepnote embeds, images, etc. a bit easier on your story. See the shortcodes tab for more information on the list.
+> Hugo accepts both Markdown and HTML tags directly in the content, but if possible, please try to use just the Markdown and provided shortcodes for formatting.
+
+### 4. Looking at your story in the Deploy Preview and repeating 3 until you think it's ready for review
+Head over to your Pull Request. Under the comments, you shohuld see an attached bot that provides a deploy preview to see a site with your story contributed! This can help to adjust the formatting of your story if something is out of place.
+
+> If you're looking for more customization, look into getting Hugo running locally so you can instantly reload your changes.
+
+### 5. Add a reviewer and update your Pull Request!
+On the right side, tag one of the contributors to the 
