@@ -1,4 +1,4 @@
-The current repository for Nagoya's Unviersity Student Accessible Research Database, or Nagoya USARD.
+Welcome to the current repository for Nagoya's Unviersity Student Accessible Research Database, or Nagoya USARD! 👋
 
 Nagoya USARD is a collection of geographical datasets for viewing. Each dataset has a list of topics to explore.
 
