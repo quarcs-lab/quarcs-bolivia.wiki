@@ -33,7 +33,6 @@ Now, let us dive into each of the respective steps:
 title: StoryTitle
 author: First Last
 date: 2023-03-22T16:17:00+06:00
-categories: economic inequality, population
 ---
 
 Hello, this is a markdown file for my story.
@@ -52,9 +51,7 @@ You'll want to get back to your markdown file that you created. To do this:
 - Click on the pencil option to modify your story
 
 Now that you're editing your story, check out the top part of the file. The information in between the three dashes (`---`) is metadata for the file. You'll want to configure these so you're credited correctly for your story and that it's searchable for future use!
-- Fix the title, author, and date of the file
-- Adjust categories that you think fit your post the best
-> What categories are there? Check out the current comprehensive list. If you think a cateogry is missing, feel free to add it with your post!
+- Adjust the title, author, and date of the file
 
 Now, commit your changes, and you should see the Pull Request update.
 
@@ -71,4 +68,4 @@ Head over to your Pull Request. Under the comments, you shohuld see an attached 
 > If you're looking for more customization, look into getting Hugo running locally so you can instantly reload your changes.
 
 ### 5. Add a reviewer and update your Pull Request!
-On the right side, tag one of the contributors to the 
+On the right side of your pull request, tag one of the contributors for review - we'll do our best to respond quickly and note if there's anything to change!
