@@ -32,7 +32,7 @@ Now, let us dive into each of the respective steps:
 ---
 title: StoryTitle
 author: First Last
-date: 2023-03-22T16:17:00+06:00
+date: 2023-03-22
 ---
 
 Hello, this is a markdown file for my story.
