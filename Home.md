@@ -8,4 +8,6 @@ Nagoya USARD is a collection of geographical datasets for viewing. Each dataset 
 Within each topic is more detailed information - graphs, maps, and a table of the relevant features.
 At the very bottom are the stories. Stories are blog posts in data analysis form, written by students, resarchers, and people like you!
 
-To learn how to contribute, check that the link in the wiki [here](https://github.com/DSSD-Madison/Nagoya/wiki/How-to-Contribute)!
+To learn how to contribute, check that the link in the wiki [here](https://github.com/DSSD-Madison/Nagoya/wiki/How-to-Contribute:-Stories)!
+
+If you're interested in contributing to the project code itself rather than the stories, check out the project contributions link [here](https://github.com/DSSD-Madison/Nagoya/wiki/How-to-Contribute:-Projects)!
