@@ -10,4 +10,4 @@ At the very bottom are the stories. Stories are blog posts in data analysis form
 
 To learn how to contribute, check that the link in the wiki [here](https://github.com/DSSD-Madison/Nagoya/wiki/How-to-Contribute:-Stories)!
 
-If you're interested in contributing to the project code itself rather than the stories, check out the project contributions link [here](https://github.com/DSSD-Madison/Nagoya/wiki/How-to-Contribute:-Projects)!
+If you're interested in contributing to the project code itself rather than the stories, check out the project contributions link [here](https://github.com/DSSD-Madison/Nagoya/wiki/How-to-Contribute:-Project)!
