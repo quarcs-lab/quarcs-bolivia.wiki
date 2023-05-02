@@ -33,6 +33,8 @@ Now, let us dive into each of the respective steps:
 title: StoryTitle
 author: First Last
 date: 2023-03-22
+summary: This is a brief summary of my story
+categories: ["Poverty", "Childcare"]
 ---
 
 Hello, this is a markdown file for my story.
