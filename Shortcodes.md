@@ -18,9 +18,14 @@ Some shortcodes also have properties, which allow you to easily customize the ap
 ```
 
 Below is a list of shortcodes that we have implemented, as well as how to use them:
+Content
 - [Image](#image)
 - [Paragraph](#paragraph)
 - [Table](#table)
+- [Deepnote](#deepnote)
+
+Structuring
+- [Columns](#columns)
 
 
 ### Image
@@ -45,4 +50,20 @@ Represents a markdown table.
 | ------------------ | ------------- |
 | Data 1             | Data 2        |
 {{< /table >}}
+```
+
+### Deepnote
+Represents a deepnote embed.
+```
+{{< deepnote src="https://embed.deepnote.com/0106b077-076a-4293-bd5e-ee96c5019ca7/b0a17adb60f14867b8dd621a1f3072d5/aa4bd3c87d9b4222b0e3c03895374ef3?height=346.72918701171875" >}}
+```
+
+### Columns
+Splits the content into the number of columns desired.
+```
+{{< columns 2 >}}
+{{< deepnote src="https://embed.deepnote.com/0106b077-076a-4293-bd5e-ee96c5019ca7/b0a17adb60f14867b8dd621a1f3072d5/aa4bd3c87d9b4222b0e3c03895374ef3?height=346.72918701171875" >}}
+||
+{{< deepnote src="https://embed.deepnote.com/0106b077-076a-4293-bd5e-ee96c5019ca7/b0a17adb60f14867b8dd621a1f3072d5/f1278fed86fd435c84419ea9a8457eef?height=274.3645935058594" >}}
+{{</ columns >}}
 ```
