@@ -30,8 +30,11 @@ Structuring
 
 ### Image
 Represents an image.
+> Note: If you've uploaded an image to the project and are looking to reference the url, the root folder "/" is the content folder.
+> The the second image will render the image at `contents/topics/sustainable-cities-and-communities/Stories/My-Images/example.png`
 ```
 {{< image class="small/medium/large" src="url" alt="alt text" >}}
+{{< image class="medium" src="/topics/sustainable-cities-and-communities/Stories/My-Images/example.png" alt="alt text" >}}
 ```
 
 ### Paragraph
