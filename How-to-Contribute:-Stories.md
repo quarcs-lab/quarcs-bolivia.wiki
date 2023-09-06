@@ -1,5 +1,3 @@
-# Edit: This page is currently under revisions
-
 Below are the steps to contributing your own story to the site!
 
 ### What is a Story?
