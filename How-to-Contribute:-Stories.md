@@ -21,12 +21,14 @@ Once you have your story ready to contribute to the project, the main steps will
 4. Review and revise
 5. Add a reviewer and update your Pull Request!
 
-Now, let us dive into each of the respective steps. You can do this either from the Github UI or by cloning the project down yourself and making the necessary changes.
+Now, let us dive into each of the respective steps. You can either do this on your local computer or on a Visual Studio Code editor in your browser from Github by going to [https://github.dev/DSSD-Madison/Nagoya](https://github.dev/DSSD-Madison/Nagoya). Just using the Github web UI is also possible, but will require some workarounds mentioned below.
 
 ### 1. Create a folder
 From the root of the project, `content/topics` contains all of the topics for the data. To create a story folder, create a folder under the topic that you want, such that the folder has a path `content/topics/{topic-you-want}/stories/{firstname}-{lastname}-{#}`. 
 
 This folder will contain your story itself and any dependencies that you want to reference (images, non-external links, etc.)
+
+> To create a folder via the Web UI, navigate to the stories folder under your desired topic, and click "Add file." Prefix your file with your folder name. Since you'll eventually need the file, add your `index.md` file such that it's structured like `{firstname}-{lastname}-{#}/index.md`.
 
 ### 2. Add story metadata
 Create an `index.md` file in your folder. 
