@@ -31,7 +31,7 @@ Some key features of Hugo:
 - **Shortcodes** - `/layouts/shortcodes/` contains HTML `.html` files that are reusable within the content. This allows users to use custom-built blocks made for the stories, which aids in formatting/embeds/images
 - **Static** - `/static/` contains static files that are copied to the generated site, which contains JavaScript `.js`, CSS `.css`, and the datasets. Files with paths like `/static/something/...` become `https://.../something/...` on the site
 
-The USARD project uses Netlify to auto-deploy the Hugo project and receieve deploy previews on PRs. This process was achieved via The [hugo-quickstart repo](https://github.com/netlify-templates/hugo-quickstart) with a one-click deploy setup.
+The USARD project uses Netlify to auto-deploy the Hugo project and receieve deploy previews on PRs. This process was achieved via The [hugo-quickstart repo](https://github.com/netlify-templates/hugo-quickstart) with a one-click deploy setup. Email dssd-madison@dssdglobal.org 
 
 Below is an FAQ of some general questions to better understand how Hugo operates.
 
