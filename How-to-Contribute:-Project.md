@@ -31,7 +31,7 @@ Some key features of Hugo:
 - **Shortcodes** - `/layouts/shortcodes/` contains HTML `.html` files that are reusable within the content. This allows users to use custom-built blocks made for the stories, which aids in formatting/embeds/images
 - **Static** - `/static/` contains static files that are copied to the generated site, which contains JavaScript `.js`, CSS `.css`, and the datasets. Files with paths like `/static/something/...` become `https://.../something/...` on the site
 
-The USARD project uses Netlify to auto-deploy the Hugo project and receieve deploy previews on PRs. This process was achieved via [Netlify's automatic framework detection upon importing project](https://docs.netlify.com/integrations/frameworks/hugo/).
+The USARD project uses Netlify to auto-deploy the Hugo project and receieve deploy previews on PRs. This process was achieved via The [hugo-quickstart repo](https://github.com/netlify-templates/hugo-quickstart) with a one-click deploy setup.
 
 Below is an FAQ of some general questions to better understand how Hugo operates.
 
@@ -42,5 +42,3 @@ This is related to [page bundles](https://gohugo.io/content-management/page-bund
 
 ### How do you know which layout file formats which content file?
 The layout file is chosen based on the content file [type](https://gohugo.io/content-management/types/). The type can be manually specified (as it is for an individual topic), or left empty, in which case its directory path from content. Hugo then looks for a folder in the `/layouts/` folder that matches it, and uses either a `index.html` or a `list.html`, depending on whether an `index.md` or a `_index.md` was used.
-
-### 
