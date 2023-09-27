@@ -1,13 +1,13 @@
-👋 Welcome to the current repository for Nagoya's Unviersity Student Accessible Research Database, or Nagoya USARD! 
+👋 Welcome to the QuaRCS Bolivia!
 
-Nagoya USARD is a collection of geographical datasets for viewing. Each dataset has a list of topics to explore.
+QuaRCS Bolivia is a project developed by [DSSD](https://dssdglobal.org/) in conjunction with [QuaRCS lab](https://quarcs-lab.org/). The mission of the project is to allow researchers and university students to easily access and contribute to this Bolivia geographical dataset. 
 
-> The current site only has one dataset - A Bolivia geojson dataset. Check out more information about this dataset from the publication here:
-[https://carlos-mendez.org/publication/20210318-economia/](https://carlos-mendez.org/publication/20210318-economia/)
+This Bolivia geographical dataset sources from the [Municipal Atlas of the Sustainable Development Goals in Bolivia 2020](https://sdsnbolivia.org/Atlas/). 
 
-Within each topic is more detailed information - graphs, maps, and a table of the relevant features.
-At the very bottom are the stories. Stories are blog posts in data analysis form, written by students, resarchers, and people like you!
+This dataset contains topics, or Sustainable Development Goals defined by the [United Nations](https://sdgs.un.org/goals). Within each goal is more detailed information - graphs, maps, and a table of the relevant features.
 
-To learn how to contribute, check that the link in the wiki [here](https://github.com/DSSD-Madison/Nagoya/wiki/How-to-Contribute:-Stories)!
+At the very bottom of a topic are the stories. **Stories are blog posts in data analysis form, written by students, resarchers, and people like you!**
 
-If you're interested in contributing to the project code itself rather than the stories, check out the project contributions link [here](https://github.com/DSSD-Madison/Nagoya/wiki/How-to-Contribute:-Project)!
+To learn how to contribute, check out https://github.com/DSSD-Madison/Nagoya/wiki/How-to-Contribute:-Stories.
+
+If you're interested in contributing to the project itself to extend its functionality, check out https://github.com/DSSD-Madison/Nagoya/wiki/How-to-Contribute:-Project.
