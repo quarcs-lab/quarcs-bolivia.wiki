@@ -1,4 +1,4 @@
-👋 Welcome to the QuaRCS Bolivia!
+👋 Welcome to the QuaRCS Bolivia wiki!
 
 QuaRCS Bolivia is a project developed by [DSSD](https://dssdglobal.org/) in conjunction with [QuaRCS lab](https://quarcs-lab.org/). The mission of the project is to allow researchers and university students to easily access and contribute to this Bolivia geographical dataset. 
 
