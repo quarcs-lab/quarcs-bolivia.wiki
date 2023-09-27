@@ -1,28 +1,30 @@
 > Not interested in contributing to the project code and instead the stories? Check out the [above link](https://github.com/DSSD-Madison/Nagoya/wiki/How-to-Contribute:-Stories) on stories instead.
 
-This page will provide information on how to contribute to the University Student Accessible Research Database (USARD). This will first cover a high level overview of the project itself, and then go through a technical breakdown.
+This page will provide information on how to contribute to QuaRCS Bolivia. This will first cover a high level overview of the project itself, and then go through a technical breakdown.
 
 It is useful to examine the project while reading this information. To get the project running locally, check out the latter half of the README provided at the root of this project.
 
 # High Level Overview
-![USARD Context and Breakdown](https://github.com/DSSD-Madison/Nagoya/assets/85135277/ddcf42e8-831e-46be-b4af-1e8182f2f83e)
+![QuaRCS Bolivia Overview](https://github.com/DSSD-Madison/Nagoya/assets/85135277/7a7195ae-b14d-455f-8470-dbe14c22f341)
 
-The USARD project aims to be a database with a collection of geographic datasets related to sustainable development across subnational regions and countries. 
+The mission of QuaRCS Bolivia is to allow researchers and university students to easily access and contribute to the Bolivia geographical dataset. 
 
-There are several key terms related to the USARD project:
-- **Dataset** - A geographical dataset that is provided by the project for analysis.
-- **Topic** - A grouping of related features within a dataset for analysis. A dataset has a collection of topics.
+There are several key terms:
+- **Dataset** - A geographical dataset that is provided by the project for analysis. Here, the dataset is the Bolivia dataset.
+- **Topic** - A grouping of related features within a dataset for analysis, which currently are Sustianable Development Goals (SDG). A dataset has a collection of topics.
 - **Stories** - A investigation performed under a topic using the related features (or potentially other features as well). A topic has a collection of stories.
 
-The USARD project enables interactivity via its **stories** - users, and particularly university students, can gain insights from details under each topic as well as other stories. They then can contribute their own stories themselves.
+> The reason for the distinction between a topic and a SDG is to demonstrate extensibility - the topics don't have to be SDGs, and can be extended as necessary to adjust for new categorizations.
 
-As of current, developers introduce the datasets and topics. (Note: However, this isn't to say that this project can't be extended to allow users to do this too. This would just require some structural changes and further documentation on those processes).
+QuaRCS Bolivia enables interactivity via its **stories** - users, and particularly university students, can gain insights from details under each topic as well as other stories. They then can contribute their own stories themselves.
+
+As of current, developers introduce the topics. (This isn't to say that this project can't be extended to allow users to do this too. This would just require some further documentation on those processes).
 
 # Technical Breakdown
 
-The USARD project depends on Hugo primarily, a static site generator framework. There are some key features of Hugo that are used for the project to make it easy for users to contribute stories.
+QuaRCS Bolivia primarily depends on Hugo, a static site generator framework. There are some key features of Hugo that are used for the project to make it easy for users to contribute stories.
 
-> Note: Hugo is both complex and made generic, often has many ways to do one thing. The existing code hopefully self-documents practices that are followed within the project. The Go templating that Hugo relies on can be pretty hard to follow, so it may be valuable to look at an independent introduction to Hugo. 
+> Note: Hugo is both complex and generic, and often has many ways to do one thing. The existing code hopefully self-documents practices that are followed within the project. The Go templating that Hugo relies on can be pretty hard to follow, so it may be valuable to look at an independent introduction. This site here is a good start: https://cloudcannon.com/blog/the-ultimate-guide-to-hugo-sections/
 
 Some key features of Hugo:
 - **Content** - `/contents/` contains Markdown `.md` files that include not only the structure of the project that determines the URL file paths, but also also all of the stories and their related resources. Story folders under a topic can be located under `/contents/topics/{topic}/stories/*`
@@ -31,7 +33,7 @@ Some key features of Hugo:
 - **Shortcodes** - `/layouts/shortcodes/` contains HTML `.html` files that are reusable within the content. This allows users to use custom-built blocks made for the stories, which aids in formatting/embeds/images
 - **Static** - `/static/` contains static files that are copied to the generated site, which contains JavaScript `.js`, CSS `.css`, and the datasets. Files with paths like `/static/something/...` become `https://.../something/...` on the site
 
-The USARD project uses Netlify to auto-deploy the Hugo project and receieve deploy previews on PRs. This process was achieved via The [hugo-quickstart repo](https://github.com/netlify-templates/hugo-quickstart) with a one-click deploy setup. Email dssd-madison@dssdglobal.org 
+QuaRCS Bolivia uses Netlify to auto-deploy the Hugo project and receieve deploy previews on PRs. This process was achieved via The [hugo-quickstart repo](https://github.com/netlify-templates/hugo-quickstart) with a one-click deploy setup. Email dssd-madison@dssdglobal.org if you would like to learn more or contribute to the Netlify configuration.
 
 Below is an FAQ of some general questions to better understand how Hugo operates.
 
