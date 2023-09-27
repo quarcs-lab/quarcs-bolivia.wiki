@@ -7,7 +7,7 @@ Check out some of the existing stories on the site: https://quarcs-bolivia.netli
 
 # Drafting a New Story
 Here are a series of steps to creating a story:
-- Take the data [here](https://github.com/DSSD-Madison/Nagoya/blob/main/static/data/GeoDS4Bolivia/GeoDS4Bolivia.geojson) and explore! Or, if you have a direction already:
+- Take the data [here](https://github.com/DSSD-Madison/Nagoya/blob/main/data/GeoDS4Bolivia/GeoDS4Bolivia.geojson) and explore! Or, if you have a direction already:
 - Consider an applicable topic and tags for the story. What is your focus for your story?
 - Consider relevant features in the dataset.
 
