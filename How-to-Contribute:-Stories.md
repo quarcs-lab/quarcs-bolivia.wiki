@@ -29,29 +29,26 @@ From the root of the project, `content/topics` contains all of the topics for th
 
 This folder will contain your story itself and any dependencies that you want to reference (images, non-external links, etc.).
 
-> To create a folder via the Web UI, navigate to the stories folder under your desired topic and click "Add file." Prefix your file with your folder name. Since you'll eventually need the file, add your `index.md` file so that it's structured like `{firstname}-{lastname}-{#}/index.md`.
+> To create a folder via the Web UI, navigate to the stories folder under your desired topic and click "Add file." Prefix your file with your folder name. Since you'll eventually need the file, add your `story.md` file so that it's structured like `{firstname}-{lastname}-{#}/story.md`.
 
 ### 2. Add story metadata
-Create an `index.md` file in your folder.
+Create an `story.md` file in your folder.
 
 You can use the below template as a starting point:
 ```md
 ---
-title: My Example Story
+title: Building out a Story
 author: Geoffrey Xue
-date: 2023-09-27
-categories: ["population", "growth"]
+date: 2023-09-26
 ---
-
-This is an example story.
-
+This is an example story. Hello World!
 ```
 
 The information in between the three dashes (`---`) is [front matter](https://gohugo.io/content-management/front-matter/), which is just metadata for the file. You'll want to configure these so you're credited correctly for your story and that it's searchable for future use!
 - Adjust the title, author, and date of the file.
 
 ### 3. Edit story content
-The story content is pure Markdown. For some tips on modifying a Markdown file, check out this link: https://www.markdownguide.org/getting-started/.
+The story content can be written in both Markdown and HTML, but the HTML will require something called a shortcode. You can see examples of Markdown components and HTML embeds + custom HTML in the example story [in the Github project](https://github.com/DSSD-Madison/Nagoya/blob/main/content/topics/example/stories/geoffrey-xue-1/story.md) and [on the website](https://quarcs-bolivia.netlify.app/topics/example/).
 
 ### 4. Review and revise
 Commit your changes and push a new branch to the project. Create a pull request to the project.
