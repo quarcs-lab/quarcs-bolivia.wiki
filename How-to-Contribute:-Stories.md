@@ -40,6 +40,8 @@ You can use the below template as a starting point:
 title: Building out a Story
 author: Geoffrey Xue
 date: 2023-09-26
+links:
+  project: https://github.com/DSSD-Madison/Nagoya
 ---
 This is an example story. Hello World!
 ```
